@@ -1,12 +1,18 @@
-# Amiga Demo Template
+# TYO-Arvika-Demo1
 
-A reusable restoration workspace for Amiga demos by Mr Magoo / Fenzie
-(The Young Ones, later DefJam). Based on the working development setups of
-The Mighty Copperlist and Vortex 42 Party Demo 2.
+This checkout preserves the original and provides a **relocatable Refined**.
+The original runs from `original/TYO-1988`; Refined builds from `src/`. It
+restores the original scrolling bitmap, Copper color effect, two animated
+attached-sprite titles and the looping Paula sample.
 
-This private template contains no historical demo binaries, graphics, music,
-Kickstart images or emulator binaries. Replace this README with the production
-README using the outline in [RESTORATION.md](RESTORATION.md).
+- **Cmd+Shift+B** builds `build/TYO-Arvika-Demo1-2026`.
+- **Copperline / Refined / A500 / KS1.3** starts it directly.
+- **Amiga: ADF Refined** builds `build/TYO-Arvika-Demo1-2026.adf`.
+- **Left click** exits and restores the caller's display.
+
+The build uses `src/` and the local display and audio assets. It does not read or unpack the
+original or depend on the private template. See [the verified original](analysis/baseline.md),
+[the display map](analysis/display-map.md) and [the measured timing and restored audio](analysis/refined-timing-audio.md).
 
 ## Start a project
 
