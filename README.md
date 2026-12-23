@@ -36,9 +36,10 @@ passage loops under the animation; there is no tracker replay.
 The production is credited to **The Young Ones**. Handles including Fenzie,
 Vyvyan and The Black Adder appear in the artwork, but the display does not
 assign individual roles. A [comment on the Demozoo entry](https://demozoo.org/productions/1321/)
-identifies the sampled recording as “Young Ones Everywhere” by Stephanie
-(1986); the restoration verified the sample against the original executable,
-not against an independently sourced recording.
+identifies the sampled recording as “Young Ones Everywhere” by Stéphanie of Monaco
+(1986). Fenzie confirms the performer; the PCM is byte-identical to the
+Reaktionstest sample. The restoration verified the sample against the original
+executable, not against an independently sourced recording.
 
 ## Original Scrolltext
 
