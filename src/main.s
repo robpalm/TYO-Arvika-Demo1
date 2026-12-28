@@ -48,8 +48,18 @@ DemoLoop:
         btst    #6,CIAA_PRA             ; active-low left button
         beq.s   LeaveDemo
         bsr.w   MoveSprites
+        ; Sprite DMA sees updates immediately, whereas the Copper fetches
+        ; the next frame's pan pointers. Keep that historical visual phase
+        ; at half speed by delaying the first pan step one additional field.
+        tst.b   PanStarted
+        bne.s   .pan
+        st      PanStarted
+        bra.s   .panReady
+.pan:
         bsr.w   PanPlayfield
+.panReady:
         bsr.w   SetBitplanePointers
+        eori.b  #1,MotionHalf
         bra.s   DemoLoop
 
 LeaveDemo:
@@ -132,6 +142,14 @@ YRepeat:         dc.l 0
 XRepeat:         dc.l 0
 LeftCursor:      dc.l 0
 RightCursor:     dc.l 0
+MotionHalf:      dc.b 0
+PanStarted:      dc.b 0
+PanHalf:         dc.b 0
+PanRemainderX:   dc.b 0
+PanRemainderY:   dc.b 0
+LeftPositions:   dcb.b SpriteRecords,$40
+RightPositions:  dcb.b SpriteRecords,$cc
+        even
 
         include "src/display-data.i"
         include "src/motion-data.i"

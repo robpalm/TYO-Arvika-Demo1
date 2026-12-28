@@ -66,6 +66,29 @@ graphics. There is no text stream to transcribe.
 See the [display map](analysis/display-map.md) and
 [timing and audio notes](analysis/refined-timing-audio.md) for measurements.
 
+## Director's Cut experiment (2026)
+
+On this branch both the panoramic camera and the two sprite title columns
+move at half the original speed while still being updated every PAL field.
+The original bitmaps, palette ramp, sprite artwork and sampled audio remain
+unchanged. Original and Refined on `main` are unaffected.
+
+- **Pan:** each signed pixel delta is divided into two integer steps whose
+  sum equals the original. The 100-update schedule now takes 200 PAL fields
+  (4 s), and the peak per-field step decreases from 14 to 7 horizontal pixels
+  and from 11 to 6 vertical pixels. The original 320 × 256 pan limits and
+  scheduled trajectories are retained.
+- **Sprites:** each original 8-bit HSTART history state is advanced every
+  other field. Intermediate frames use the exact halfway positions, writing
+  the ninth HSTART bit in SPRxCTL as well as SPRxPOS. Peak motion decreases
+  from 12 to 6 low-resolution pixels per field, without changing the title
+  artwork or original trajectories.
+- **Verification:** 136 consecutive reference frames match every second
+  field of Director's Cut pixel for pixel in A500 PAL Copperline captures
+  (480 distinct Director's Cut frames). An initial one-field pan delay
+  preserves the original relative phase of Copper and sprite DMA. 25
+  regression tests pass.
+
 ## Restoration Journey
 
 1. Decoded the original SABB stream using the Demo 2 unpacker, and verified
