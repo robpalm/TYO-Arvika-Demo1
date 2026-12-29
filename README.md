@@ -2,9 +2,8 @@
 
 **The Young Ones (TYO) · Arvika, Sweden · 15 May 1988 · Amiga OCS / Motorola 68000**
 
-Restored in 2026 by Robert Palmqvist (Fenzie). A single panoramic bitmap,
-two columns of animated hardware sprites and a looped sample make up this
-early Amiga demo.
+A single panoramic bitmap, two columns of animated hardware sprites and a
+looped sample make up this early Amiga demo. I restored it in 2026 as Fenzie.
 
 ![Refined Vortex 42 Party Demo 1 running in Copperline](assets/preview/refined-a500.png)
 
@@ -30,16 +29,6 @@ passage loops under the animation; there is no tracker replay.
 **Original** is the unchanged packed executable, `original/TYO-1988`.
 **Refined** is the maintained, relocatable AmigaDOS version built from
 `src/main.s` and the recovered assets.
-
-## Original Credits
-
-The production is credited to **The Young Ones**. Handles including Fenzie,
-Vyvyan and The Black Adder appear in the artwork, but the display does not
-assign individual roles. A [comment on the Demozoo entry](https://demozoo.org/productions/1321/)
-identifies the sampled recording as “Young Ones Everywhere” by Stéphanie of Monaco
-(1986). Fenzie confirms the performer; the PCM is byte-identical to the
-Reaktionstest sample. The restoration verified the sample against the original
-executable, not against an independently sourced recording.
 
 ## Original Scrolltext
 
@@ -118,7 +107,7 @@ uses the checked-in source and assets; it does not unpack the original or
 require access to the private template.
 
 1. In VS Code, press **Cmd+Shift+B** to build `build/TYO-Arvika-Demo1-2026`.
-2. Run **Copperline / Refined / A500 / KS1.3** for direct launch, or use
+2. Run **CL 1.3** for direct launch, or use
    **Amiga: ADF Refined** to build `build/TYO-Arvika-Demo1-2026.adf`.
    ADF creation requires `copperline-ctl`. Keep local emulator and legally
    obtained Kickstart paths in VS Code user settings, not the repository.
@@ -165,8 +154,8 @@ recording.
 
 ## Acknowledgements & References
 
-- The Young Ones for the original production; Fenzie for the restoration,
-  with assistance from ChatGPT.
+- Thanks to my fellow members of The Young Ones for the original production.
+  I restored it in 2026 with assistance from ChatGPT.
 - [Demozoo production entry](https://demozoo.org/productions/1321/),
   [party archive](https://demozoo.org/parties/29/) and
   [Digitech pack entry](https://demozoo.org/productions/1318/).
@@ -174,3 +163,18 @@ recording.
   checks; [IRA](https://github.com/AgileEhsan/ira-m68k-reassembler),
   [vasm](https://sun.hasenbraten.de/vasm/) and
   [vlink](https://sun.hasenbraten.de/vlink/) for analysis and assembly.
+
+## Original Credits
+
+The production is credited to **The Young Ones**. The artwork names my handle at the time (Fenzie), Vyvyan and
+The Black Adder, but the display does not assign individual roles.
+
+- Mr Magoo / Fenzie (Robert Palmqvist).
+- The Black Adder (Mårten Sundling).
+
+A [comment on the Demozoo entry](https://demozoo.org/productions/1321/)
+identifies the sampled recording as “Young Ones Everywhere” by Stéphanie of Monaco
+(1986). I recall that the performer was Stéphanie of Monaco; the PCM is
+byte-identical to the
+Reaktionstest sample. The restoration verified the sample against the original
+executable, not against an independently sourced recording.
